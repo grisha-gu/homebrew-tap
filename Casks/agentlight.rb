@@ -1,6 +1,6 @@
 cask "agentlight" do
-  version "0.3.2"
-  sha256 "bf75988d75bc516d3c7ba8fd5e09d3844de8a3e456d3cafff5b3d167489c2e3b"
+  version "0.4.0"
+  sha256 "b39abf03ac214e7241bb2e851bcabbe4de7ced7aa5b7169cc8b68e17e2e659c4"
 
   url "https://github.com/grisha-gu/agentlight/releases/download/v#{version}/AgentLight-#{version}.zip"
   name "AgentLight"
